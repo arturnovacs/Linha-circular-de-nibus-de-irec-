@@ -1,3 +1,6 @@
+#ifndef TRANSPORTE_H
+#define TRANSPORTE_H
+
 #define MAX_FROTA 10
 
 typedef struct {
@@ -21,3 +24,5 @@ typedef struct {
     int lotacao;
     int capacidade;
 } Onibus;
+
+#endif
